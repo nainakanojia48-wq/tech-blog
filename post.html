@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <!-- HEADER / NAVBAR -->
+  <header>
+    <div class="logo">Tech<span>Code</span></div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="index.html#blogs">Blog</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- BLOG POST SECTION -->
+  <section class="post-section">
+    <div class="post-container">
+      <h1>Learn HTML in 1 Hour</h1>
+      <p class="post-meta">By Naina | Oct 15, 2025 | Tech & Coding</p>
+      <img src="images/blog1.jpg" alt="Learn HTML" class="post-image">
+
+      <div class="post-content">
+        <p>HTML is the foundation of every website. In this tutorial, you will learn all the essential elements and structure of HTML in just one hour...</p>
+        <p>Start by understanding the basic tags like <code>&lt;html&gt;</code>, <code>&lt;head&gt;</code>, and <code>&lt;body&gt;</code>. Then move on to headings, paragraphs, links, images, lists, and tables. By the end of this article, you’ll be ready to build your first website.</p>
+        <p>Remember to practice as you go — the more you code, the faster you'll learn!</p>
+      </div>
+
+      <!-- RELATED POSTS -->
+      <div class="related-posts">
+        <h3>Related Articles</h3>
+        <div class="related-container">
+          <div class="related-card">
+            <img src="images/blog2.jpg" alt="JS Basics">
+            <h4>JavaScript Basics for Beginners</h4>
+            <a href="post.html" class="read-more">Read More</a>
+          </div>
+          <div class="related-card">
+            <img src="images/blog3.jpg" alt="VS Code Extensions">
+            <h4>Top 10 VS Code Extensions</h4>
+            <a href="post.html" class="read-more">Read More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- COMMENT SECTION -->
+<section class="comments-section">
+  <h3>Leave a Comment</h3>
+  <form id="comment-form">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <textarea id="comment" placeholder="Your Comment" required></textarea>
+    <button type="submit">Submit Comment</button>
+  </form>
+
+  <div id="comments-list">
+    <!-- JS will display comments here -->
+  </div>
+</section>
+
+<!-- NEWSLETTER SIGNUP -->
+<section class="newsletter-section">
+  <h3>Subscribe to Our Newsletter</h3>
+  <form id="newsletter-form">
+    <input type="email" id="email" placeholder="Your Email" required>
+    <button type="submit">Subscribe</button>
+  </form>
+  <p id="newsletter-msg"></p>
+</section>
+
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Tech & Coding Blog | Designed by Naina 💜</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

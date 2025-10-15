@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blogger</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HEADER / NAVBAR -->
+  <header>
+    <!-- Add inside header in index.html -->
+<div class="menu-toggle" id="mobile-menu">&#9776;</div>
+
+    <div class="logo">Tech<span>Code</span></div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="post.html">Blog</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Welcome to <span>Tech & Coding</span></h1>
+      <p>Your daily dose of coding tutorials, tech news, and programming tips.</p>
+      <a href="#blogs" class="btn">Read Latest Articles</a>
+    </div>
+  </section>
+
+  <!-- BLOG PREVIEW SECTION -->
+  <section class="blog-section" id="blogs">
+    <h2>Latest Articles</h2>
+    <div class="blog-container">
+      <div class="blog-card">
+        <img src="images/blog1.jpg" alt="Blog 1">
+        <h3>Learn HTML in 1 Hour</h3>
+        <p>Step-by-step HTML guide for beginners to start building websites quickly...</p>
+        <a href="post.html" class="read-more">Read More</a>
+      </div>
+
+      <div class="blog-card">
+        <img src="images/blog2.jpg" alt="Blog 2">
+        <h3>JavaScript Basics for Beginners</h3>
+        <p>Understanding JS fundamentals: variables, functions, and events explained...</p>
+        <a href="post.html" class="read-more">Read More</a>
+      </div>
+
+      <div class="blog-card">
+        <img src="images/blog3.jpg" alt="Blog 3">
+        <h3>Top 10 VS Code Extensions</h3>
+        <p>Boost your coding productivity with these essential VS Code extensions...</p>
+        <a href="post.html" class="read-more">Read More</a>
+      </div>
+    </div>
+  </section>
+  <!-- BLOG SECTION with Sidebar -->
+<section class="blog-section" id="blogs">
+  <h2></h2>
+  <div class="blog-wrapper">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h3>Categories</h3>
+      <ul id="category-list">
+        <li data-category="All">All</li>
+        <li data-category="HTML">HTML</li>
+        <li data-category="CSS">CSS</li>
+        <li data-category="JavaScript">JavaScript</li>
+        <li data-category="ReactJS">ReactJS</li>
+        <li data-category="Tools">Tools</li>
+      </ul>
+    </aside>
+
+    <!-- Blog Cards Container -->
+    <div class="blog-container">
+      <!-- JS will populate blog cards here -->
+    </div>
+  </div>
+</section>
+
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Tech & Coding Blog | Designed by Naina 💜</p>
+  </footer>
+
+
+  </script>
+
+</body>
+</html>
